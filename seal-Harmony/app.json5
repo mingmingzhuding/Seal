@@ -1,0 +1,12 @@
+{
+  "app": {
+    "bundleName": "com.junkfood.seal.harmony",
+    "vendor": "junkfood",
+    "versionCode": 1000000,
+    "versionName": "1.0.0",
+    "minAPIVersion": 10,
+    "targetAPIVersion": 10,
+    "apiReleaseType": "Release",
+    "autoRelease": true
+  }
+}

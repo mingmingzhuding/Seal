@@ -1,0 +1,128 @@
+{
+  "string": [
+    {
+      "name": "module_desc",
+      "value": "Seal - 视频音频下载器"
+    },
+    {
+      "name": "EntryAbility_desc",
+      "value": "Seal 应用入口"
+    },
+    {
+      "name": "EntryAbility_label",
+      "value": "Seal"
+    },
+    {
+      "name": "app_name",
+      "value": "Seal"
+    },
+    {
+      "name": "internet_permission_reason",
+      "value": "用于从网络下载视频和音频文件"
+    },
+    {
+      "name": "write_media_permission_reason",
+      "value": "用于保存下载的视频和音频文件到设备存储"
+    },
+    {
+      "name": "read_media_permission_reason",
+      "value": "用于读取已下载的媒体文件"
+    },
+    {
+      "name": "download",
+      "value": "下载"
+    },
+    {
+      "name": "downloads",
+      "value": "下载列表"
+    },
+    {
+      "name": "tasks",
+      "value": "任务"
+    },
+    {
+      "name": "settings",
+      "value": "设置"
+    },
+    {
+      "name": "about",
+      "value": "关于"
+    },
+    {
+      "name": "paste_link",
+      "value": "粘贴链接"
+    },
+    {
+      "name": "enter_link",
+      "value": "输入链接"
+    },
+    {
+      "name": "start_download",
+      "value": "开始下载"
+    },
+    {
+      "name": "downloading",
+      "value": "下载中..."
+    },
+    {
+      "name": "download_completed",
+      "value": "下载完成"
+    },
+    {
+      "name": "download_error",
+      "value": "下载失败"
+    },
+    {
+      "name": "video_format",
+      "value": "视频格式"
+    },
+    {
+      "name": "audio_format",
+      "value": "音频格式"
+    },
+    {
+      "name": "quality",
+      "value": "画质"
+    },
+    {
+      "name": "embed_metadata",
+      "value": "嵌入元数据"
+    },
+    {
+      "name": "embed_thumbnail",
+      "value": "嵌入封面"
+    },
+    {
+      "name": "embed_subtitle",
+      "value": "嵌入字幕"
+    },
+    {
+      "name": "download_directory",
+      "value": "下载目录"
+    },
+    {
+      "name": "general_settings",
+      "value": "通用设置"
+    },
+    {
+      "name": "appearance",
+      "value": "外观"
+    },
+    {
+      "name": "network",
+      "value": "网络"
+    },
+    {
+      "name": "dark_mode",
+      "value": "深色模式"
+    },
+    {
+      "name": "language",
+      "value": "语言"
+    },
+    {
+      "name": "version",
+      "value": "版本"
+    }
+  ]
+}

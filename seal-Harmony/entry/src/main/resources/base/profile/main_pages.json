@@ -1,0 +1,10 @@
+{
+  "src": [
+    "pages/Index",
+    "pages/DownloadPage",
+    "pages/VideoListPage",
+    "pages/TaskListPage",
+    "pages/SettingsPage",
+    "pages/AboutPage"
+  ]
+}
